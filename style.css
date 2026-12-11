@@ -81,3 +81,75 @@ body {
 .header-logo:hover {
     opacity: 0.85;
 }
+
+/* Mode sombre : arrière-plans, cartes, accordéon, tableau et pied de page */
+html[data-bs-theme="dark"],
+html[data-bs-theme="dark"] body,
+body.dark-mode {
+    background-color: #11151a !important;
+    color: #f1f3f5 !important;
+}
+
+html[data-bs-theme="dark"] .card,
+body.dark-mode .card {
+    background-color: #1a2028 !important;
+    color: #f1f3f5 !important;
+    border-color: #2c3540 !important;
+}
+
+html[data-bs-theme="dark"] .custom-hero,
+body.dark-mode .custom-hero {
+    background-color: #1a2028 !important;
+    color: #f1f3f5 !important;
+    border-color: #2c3540 !important;
+}
+
+html[data-bs-theme="dark"] .accordion-item,
+body.dark-mode .accordion-item {
+    background-color: #1a2028 !important;
+    color: #f1f3f5 !important;
+    border-color: #2c3540 !important;
+}
+
+html[data-bs-theme="dark"] .accordion-button,
+body.dark-mode .accordion-button {
+    background-color: #212832 !important;
+    color: #f1f3f5 !important;
+}
+
+html[data-bs-theme="dark"] .accordion-button:not(.collapsed),
+body.dark-mode .accordion-button:not(.collapsed) {
+    background-color: #28313d !important;
+    color: #ffffff !important;
+}
+
+html[data-bs-theme="dark"] .table,
+body.dark-mode .table {
+    --bs-table-bg: #1a2028 !important;
+    --bs-table-striped-bg: #202731 !important;
+    --bs-table-hover-bg: #27303c !important;
+    color: #f1f3f5 !important;
+    border-color: #2c3540 !important;
+}
+
+html[data-bs-theme="dark"] .site-footer,
+body.dark-mode .site-footer {
+    background-color: #0d1014 !important;
+    color: #adb5bd !important;
+    border-color: #2c3540 !important;
+}
+
+/* Pied de tableau et badge de moyenne en mode sombre */
+html[data-bs-theme="dark"] tfoot.table-light,
+html[data-bs-theme="dark"] tfoot.table-light td,
+body.dark-mode tfoot.table-light,
+body.dark-mode tfoot.table-light td {
+    background-color: #212832 !important;
+    color: #f1f3f5 !important;
+}
+
+html[data-bs-theme="dark"] tfoot .badge-house-teal,
+body.dark-mode tfoot .badge-house-teal {
+    background-color: #0d9488 !important;
+    color: #ffffff !important;
+}
