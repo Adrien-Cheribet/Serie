@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dr. House - Présentation de la série</title>
+
+    <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header text-white py-3 text-center">
+        <div class="container">
+            <a href="index.html" class="d-inline-block">
+                <img src="image/Logo.png" alt="Logo Dr. House" class="header-logo" />
+            </a>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark house-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-heart-pulse-fill me-2" aria-hidden="true"></i>Dr. House
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="bi bi-file-text me-1" aria-hidden="true"></i>Synopsis
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="personnages.html">
+                            <i class="bi bi-people me-1" aria-hidden="true"></i>Personnages
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="diffusion.html">
+                            <i class="bi bi-broadcast me-1" aria-hidden="true"></i>Diffusion
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <!-- Emplacement pour l'affiche de la série en grand -->
+        <section class="mb-5">
+            <figure class="figure w-100 text-center">
+                <img src="image/Affiche.jpg" class="figure-img img-fluid rounded-3 shadow"
+                    style="max-height: 550px; width: auto; max-width: 100%; object-fit: contain;"
+                    alt="Affiche officielle de la série Dr. House" />
+                <figcaption class="figure-caption">
+                    <i class="bi bi-image me-1" aria-hidden="true"></i>Affiche de la série <em>Dr. House</em> parodiant la Cène
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- Texte de présentation / synopsis -->
+        <div id="synopsis" class="p-5 rounded-3 shadow-sm custom-hero mb-5">
+            <h2 class="display-5 fw-bold">
+                <i class="bi bi-hospital me-2" aria-hidden="true"></i>Bienvenue à Princeton-Plainsboro
+            </h2>
+            <p class="lead mt-3">
+                Le Dr Gregory House est un médecin brillant, cynique et misanthrope qui dirige le département de
+                médecine diagnostique de l'hôpital universitaire de Princeton-Plainsboro, dans le New Jersey.
+            </p>
+            <p>
+                Entouré de son équipe de médecins talentueux, il résout les cas médicaux les plus complexes et
+                inexplicables, tout en luttant contre ses propres démons et sa dépendance à la Vicodin.
+            </p>
+            <a href="#production" class="btn btn-house-primary btn-lg mt-2 btn-custom">
+                <i class="bi bi-camera-reels me-2" aria-hidden="true"></i>Équipe de production
+            </a>
+        </div>
+
+        <!-- Grande image de l'hôpital Princeton-Plainsboro -->
+        <section class="mb-5">
+            <figure class="figure w-100 text-center">
+                <img src="image/Princeton.jpg" class="figure-img img-fluid rounded-3 shadow w-100"
+                    style="max-height: 500px; object-fit: cover;"
+                    alt="Vue extérieure de l'hôpital universitaire de Princeton-Plainsboro" />
+                <figcaption class="figure-caption">
+                    <i class="bi bi-geo-alt me-1" aria-hidden="true"></i>L'hôpital universitaire fictif de Princeton-Plainsboro (New Jersey)
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- Équipe de production avec photos -->
+        <section id="production" class="row g-4">
+            <h3 class="mb-3 fw-bold">
+                <i class="bi bi-clapperboard me-2" aria-hidden="true"></i>Équipe de production
+            </h3>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="ratio ratio-4x3">
+                        <img src="image/David_Shore.jpg" class="card-img-top"
+                            style="object-fit: cover; object-position: top;" alt="Photo de David Shore" />
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">David Shore</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Créateur et showrunner</h6>
+                        <p class="card-text">
+                            À l'origine du concept de la série, il a façonné l'identité narrative de <em>Dr. House</em>
+                            en mêlant enquête médicale, humour noir et drame psychologique.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="ratio ratio-4x3">
+                        <img src="image/Katie_Jacobs.jpg" class="card-img-top"
+                            style="object-fit: cover; object-position: top;" alt="Photo de Katie Jacobs" />
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Katie Jacobs</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Productrice exécutive &amp; réalisatrice</h6>
+                        <p class="card-text">
+                            Figure clé de la production et de la mise en scène, elle a réalisé de nombreux épisodes
+                            marquants et contribué au rythme visuel de la série.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="row g-0">
+                        <div class="col-6">
+                            <div class="ratio ratio-1x1">
+                                <img src="image/Paul_Attansio.webp" class="rounded-top-left"
+                                    style="object-fit: cover; object-position: top;" alt="Photo de Paul Attanasio" />
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="ratio ratio-1x1">
+                                <img src="image/Bryan_Singer.webp" class="rounded-top-right"
+                                    style="object-fit: cover; object-position: top;" alt="Photo de Bryan Singer" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Paul Attanasio &amp; Bryan Singer</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">Producteurs exécutifs</h6>
+                        <p class="card-text">
+                            Impliqués dès les débuts du projet, ils ont participé au développement de l'univers de la
+                            série et à la réalisation de son pilote.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer py-4 mt-5 border-top text-center text-muted">
+        <div class="container">
+            <p class="mb-1">
+                <i class="bi bi-heart-pulse me-1" aria-hidden="true"></i><strong>Dr. House</strong> — Site dédié à la série télévisée (2004–2012)
+            </p>
+            <small>
+                <a href="index.html" class="text-decoration-none me-3">Synopsis</a>
+                <a href="personnages.html" class="text-decoration-none me-3">Personnages</a>
+                <a href="diffusion.html" class="text-decoration-none">Diffusion</a>
+            </small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

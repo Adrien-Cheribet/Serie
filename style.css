@@ -1,0 +1,83 @@
+:root {
+    --house-bg: #e6eaee;
+    --house-surface: #f8fafc;
+    --house-ink: #161b22;
+    --house-muted: #55606e;
+    --house-dark: #0f1419;
+    --house-slate: #1e2733;
+    --house-teal: #1b6ca8;
+    --house-teal-dark: #145280;
+    --house-amber: #c87d28;
+    --house-border: #cfd7e0;
+}
+
+body {
+    background-color: var(--house-bg);
+    color: var(--house-ink);
+}
+
+.site-header {
+    background-color: var(--house-dark);
+    border-bottom: 3px solid var(--house-amber);
+}
+
+.house-nav {
+    background-color: var(--house-slate);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.house-nav .nav-link.active {
+    color: #ffffff;
+    border-bottom: 2px solid var(--house-amber);
+}
+
+.custom-hero {
+    background-color: var(--house-surface);
+    border-color: var(--house-border);
+    border-left: 5px solid var(--house-teal);
+}
+
+.card {
+    background-color: var(--house-surface);
+    border-color: var(--house-border);
+}
+
+.card-header.house-card-header {
+    background-color: var(--house-slate);
+    color: #ffffff;
+    border-bottom: 2px solid var(--house-teal);
+}
+
+.btn-house-primary {
+    background-color: var(--house-teal);
+    border-color: var(--house-teal);
+    color: #ffffff;
+}
+
+.btn-house-primary:hover,
+.btn-house-primary:focus {
+    background-color: var(--house-teal-dark);
+    border-color: var(--house-teal-dark);
+    color: #ffffff;
+}
+
+.badge-house-teal {
+    background-color: var(--house-teal);
+    color: #ffffff;
+}
+
+.badge-house-amber {
+    background-color: var(--house-amber);
+    color: #ffffff;
+}
+
+.header-logo {
+    max-height: 60px;
+    width: auto;
+    filter: invert(1);
+    transition: opacity 0.2s ease;
+}
+
+.header-logo:hover {
+    opacity: 0.85;
+}
