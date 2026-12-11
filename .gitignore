@@ -1,0 +1,8 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Fichiers temporaires / éditeur
+*.swp
+*.log
